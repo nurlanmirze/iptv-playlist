@@ -1,0 +1,82 @@
+#EXTM3U
+
+#EXTINF:-1 group-title="Azərbaycan Kanalları",Alvin Channel TV
+https://cdn10-alvinchannel.yayin.com.tr/alvinchannel/alvinchannel/playlist.m3u8
+
+#EXTINF:-1 group-title="Azərbaycan Kanalları",AnewZ
+https://53be5ef2d13aa.streamlock.net/cubesanewz-secure/smil:cubesanewz-secure-web.smil/playlist.m3u8
+
+#EXTINF:-1 group-title="Azərbaycan Kanalları",APA TV
+http://stream.apa.tv/apastream/index.m3u8
+
+#EXTINF:-1 group-title="Azərbaycan Kanalları",ARB
+https://raw.githubusercontent.com/UzunMuhalefet/streams/main/myvideo-az/arb.m3u8
+
+#EXTINF:-1 group-title="Azərbaycan Kanalları",ARB 24
+https://raw.githubusercontent.com/UzunMuhalefet/streams/main/myvideo-az/arb-24.m3u8
+
+#EXTINF:-1 group-title="Azərbaycan Kanalları",ARB Gunes
+https://raw.githubusercontent.com/UzunMuhalefet/streams/main/myvideo-az/arb-gunes.m3u8
+
+#EXTINF:-1 group-title="Azərbaycan Kanalları",Ayaz TV
+https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/main.m3u8
+
+#EXTINF:-1 group-title="Azərbaycan Kanalları",Az TV
+https://str.yodacdn.net/azertv/index.m3u8
+
+#EXTINF:-1 group-title="Azərbaycan Kanalları",AzStar TV
+https://live.livestreamtv.ca/azstar/amlst:azstar/playlist.m3u8
+
+#EXTINF:-1 group-title="Azərbaycan Kanalları",Baku TV
+https://rtmp.baku.tv/hls/bakutv.m3u8
+
+#EXTINF:-1 group-title="Azərbaycan Kanalları",CBC Sport
+https://mn-nl.mncdn.com/cbcsports_live/cbcsports/playlist.m3u8
+
+#EXTINF:-1 group-title="Azərbaycan Kanalları",Dunya TV
+https://stream.ftv.az/live/dunyatv.m3u8
+
+#EXTINF:-1 group-title="Azərbaycan Kanalları",EL TV
+https://live.eltv.az/live/eltv/playlist.m3u8
+
+#EXTINF:-1 group-title="Azərbaycan Kanalları",Ictimai TV
+https://live.itv.az/itv.m3u8
+
+#EXTINF:-1 group-title="Azərbaycan Kanalları",Kanal 35
+https://str2.yodacdn.net/kanal35/index.m3u8
+
+#EXTINF:-1 group-title="Azərbaycan Kanalları",Kanal S
+https://lives.atv.az:5443/KANAL-S/streams/kanals.m3u8
+
+#EXTINF:-1 group-title="Azərbaycan Kanalları",Kapaz TV
+http://85.132.78.122:8050/hls/stream/index.m3u8
+
+#EXTINF:-1 group-title="Azərbaycan Kanalları",MCJ TV
+https://raw.githubusercontent.com/UzunMuhalefet/streams/refs/heads/main/myvideo-az/mcj-tv-shop.m3u8
+
+#EXTINF:-1 group-title="Azərbaycan Kanalları",Medeniyyet TV
+https://str.yodacdn.net/medeniyyettele/index.m3u8
+
+#EXTINF:-1 group-title="Azərbaycan Kanalları",MTV Azərbaycan
+https://raw.githubusercontent.com/UzunMuhalefet/streams/refs/heads/main/myvideo-az/mtv-azerbaycan.m3u8
+
+#EXTINF:-1 group-title="Azərbaycan Kanalları",Naxcivan TV
+https://str2.yodacdn.net/ntv/video.m3u8
+
+#EXTINF:-1 group-title="Azərbaycan Kanalları",Space TV
+https://raw.githubusercontent.com/UzunMuhalefet/streams/main/myvideo-az/space-tv.m3u8
+
+#EXTINF:-1 group-title="Azərbaycan Kanalları",TMB TV
+https://raw.githubusercontent.com/UzunMuhalefet/streams/refs/heads/main/myvideo-az/tmb-azerbaycan.m3u8
+
+#EXTINF:-1 group-title="Azərbaycan Kanalları",Vilayet TV
+https://nl.livekadeh.com/hls2/vilayet.m3u8
+
+#EXTINF:-1 group-title="Azərbaycan Kanalları",VIP TV
+https://raw.githubusercontent.com/UzunMuhalefet/streams/refs/heads/main/myvideo-az/vip.m3u8
+
+#EXTINF:-1 group-title="Azərbaycan Kanalları",Xezer TV
+https://www.xezerxeber.az/stream/index.m3u8
+
+#EXTINF:-1 group-title="Azərbaycan Kanalları",KN Music TV
+https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8
